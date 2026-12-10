@@ -1,6 +1,6 @@
 # RokoriSRC
 
-**Source Code .zip Is Available in [Releases!](https://github.com/claudeisavibecodedmf/RokoriSRC/releases)
+**Source Code's .tar.gz Is Available in [Releases!](https://github.com/claudeisavibecodedmf/RokoriSRC/releases)**
 
 **Mafias's Rokori Source Code**
 
