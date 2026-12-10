@@ -5,7 +5,7 @@ LOLLL
 
 **THEY LEAKED THE SRC THEMSELFS LMFAOAOAOAOA**
 
-so Someone Just Found Native Src For rokori And Valth Forwarded them, the fact is, mafias a.k.a owner of rokori Putted The Src In The Cdn LOLL And There Was No Auth It Was Sitting there the whole time LOL, This Was The Link for It: `https://setup.rokori.com/RokoriCordial-src.tar.gz` And Yes It is Their Native SRC
+so Someone Just Found Native Source code For rokori And Valth Forwarded them, the crazy thing is, mafias a.k.a owner of rokori Putted The Source In The Cdn LOLL And There Was No Auth It Was Sitting there the whole time LOL, This Was The Link for It: `https://setup.rokori.com/RokoriCordial-src.tar.gz` And Yes It is Their Native Source code
 
 ### Clarification
 Just To Clarify, Someone Sended the link of native source code For rokori And Valth Forwarded Them On .gg/korone, it was sitting in the cdn With No authentication Which Means Everyone Can Access to the link, Im Pretty Sure They Gonna Shutdown The Link Or The Revival or do the caelus method Or Smth else (for those who dont know what is caelus method its a rebranding method.)
